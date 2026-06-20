@@ -1,0 +1,14 @@
+base_feature,mean_abs_shap,label
+thal,0.545239791039228,Thalassemia category
+cp,0.5429807667278691,Chest pain type
+ca,0.4230868439037856,Major vessels colored by fluoroscopy
+oldpeak,0.30314246520783467,ST depression induced by exercise
+thalach,0.27957585740109264,Maximum heart rate achieved
+exang,0.2671658078460173,Exercise-induced angina
+chol,0.26594777315599855,Serum cholesterol
+sex,0.26394574206951005,Sex
+slope,0.22211850701144487,Slope of peak exercise ST segment
+restecg,0.1492958348240239,Resting ECG result
+trestbps,0.10744038548813156,Resting blood pressure
+age,0.00630039546668791,Age
+fbs,0.004541228908173296,Fasting blood sugar > 120 mg/dl

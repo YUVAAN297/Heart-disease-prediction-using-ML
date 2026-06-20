@@ -1,0 +1,14 @@
+feature,label,vif
+oldpeak,ST depression induced by exercise,1.7064707982565248
+slope,Slope of peak exercise ST segment,1.6374122596993377
+thalach,Maximum heart rate achieved,1.6082947456433732
+age,Age,1.451247916852096
+exang,Exercise-induced angina,1.399794475077599
+cp,Chest pain type,1.2865024705727692
+ca,Major vessels colored by fluoroscopy,1.2374795734966622
+trestbps,Resting blood pressure,1.175290387555902
+sex,Sex,1.1601688995847437
+thal,Thalassemia category,1.147702130212808
+chol,Serum cholesterol,1.146067140791794
+fbs,Fasting blood sugar > 120 mg/dl,1.0906485948272422
+restecg,Resting ECG result,1.0600300806164198

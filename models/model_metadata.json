@@ -1,0 +1,778 @@
+{
+  "best_model_name": "Logistic Regression",
+  "model_path": "C:\\Users\\Yuvaan soni\\OneDrive\\Desktop\\AI PROJECT\\models\\heart_disease_best_model.joblib",
+  "target_meaning": {
+    "0": "Heart disease not likely",
+    "1": "Heart disease likely"
+  },
+  "decision_threshold": 0.5,
+  "dataset_provenance": "This CSV matches the common Kaggle heart-disease-uci / UCI Cleveland derivative. It uses recoded categorical values, including ca values from 0 to 4 and thal values from 0 to 3, instead of the original UCI thal codes.",
+  "numeric_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak"
+  ],
+  "categorical_features": [
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "feature_columns": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "feature_labels": {
+    "age": "Age",
+    "sex": "Sex",
+    "cp": "Chest pain type",
+    "trestbps": "Resting blood pressure",
+    "chol": "Serum cholesterol",
+    "fbs": "Fasting blood sugar > 120 mg/dl",
+    "restecg": "Resting ECG result",
+    "thalach": "Maximum heart rate achieved",
+    "exang": "Exercise-induced angina",
+    "oldpeak": "ST depression induced by exercise",
+    "slope": "Slope of peak exercise ST segment",
+    "ca": "Major vessels colored by fluoroscopy",
+    "thal": "Thalassemia category"
+  },
+  "category_labels": {
+    "sex": {
+      "0": "Female",
+      "1": "Male"
+    },
+    "cp": {
+      "0": "Typical angina",
+      "1": "Atypical angina",
+      "2": "Non-anginal pain",
+      "3": "Asymptomatic"
+    },
+    "fbs": {
+      "0": "False",
+      "1": "True"
+    },
+    "restecg": {
+      "0": "Normal",
+      "1": "ST-T wave abnormality",
+      "2": "Probable/definite LVH"
+    },
+    "exang": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "slope": {
+      "0": "Upsloping",
+      "1": "Flat",
+      "2": "Downsloping"
+    },
+    "ca": {
+      "0": "0 vessels",
+      "1": "1 vessel",
+      "2": "2 vessels",
+      "3": "3 vessels",
+      "4": "4 vessels"
+    },
+    "thal": {
+      "0": "Unknown",
+      "1": "Fixed defect",
+      "2": "Normal",
+      "3": "Reversible defect"
+    }
+  },
+  "sample_patients": {
+    "lower_risk_example": {
+      "age": 57,
+      "sex": 1,
+      "cp": 0,
+      "trestbps": 150,
+      "chol": 276,
+      "fbs": 0,
+      "restecg": 0,
+      "thalach": 112,
+      "exang": 1,
+      "oldpeak": 1.6,
+      "slope": 1,
+      "ca": 2,
+      "thal": 3
+    },
+    "high_probability_positive_example": {
+      "age": 41,
+      "sex": 0,
+      "cp": 1,
+      "trestbps": 120,
+      "chol": 204,
+      "fbs": 0,
+      "restecg": 1,
+      "thalach": 172,
+      "exang": 0,
+      "oldpeak": 0.0,
+      "slope": 2,
+      "ca": 0,
+      "thal": 2
+    },
+    "borderline_positive_example": {
+      "age": 63,
+      "sex": 1,
+      "cp": 3,
+      "trestbps": 145,
+      "chol": 233,
+      "fbs": 1,
+      "restecg": 0,
+      "thalach": 150,
+      "exang": 0,
+      "oldpeak": 2.3,
+      "slope": 0,
+      "ca": 0,
+      "thal": 1
+    }
+  },
+  "dataset_profile": {
+    "original_rows": 303,
+    "cleaned_rows": 302,
+    "duplicate_rows_removed": 1,
+    "missing_values": {
+      "age": 0,
+      "sex": 0,
+      "cp": 0,
+      "trestbps": 0,
+      "chol": 0,
+      "fbs": 0,
+      "restecg": 0,
+      "thalach": 0,
+      "exang": 0,
+      "oldpeak": 0,
+      "slope": 0,
+      "ca": 0,
+      "thal": 0,
+      "target": 0
+    },
+    "target_distribution_original": {
+      "0": 138,
+      "1": 165
+    },
+    "target_distribution_cleaned": {
+      "0": 138,
+      "1": 164
+    }
+  },
+  "metrics": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8524590163934426,
+      "precision": 0.8333333333333334,
+      "recall": 0.9090909090909091,
+      "f1_score": 0.8695652173913043,
+      "roc_auc": 0.8939393939393939
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7704918032786885,
+      "precision": 0.7435897435897436,
+      "recall": 0.8787878787878788,
+      "f1_score": 0.8055555555555556,
+      "roc_auc": 0.8906926406926408
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "accuracy": 0.7704918032786885,
+      "precision": 0.7878787878787878,
+      "recall": 0.7878787878787878,
+      "f1_score": 0.7878787878787878,
+      "roc_auc": 0.8647186147186147
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.7049180327868853,
+      "precision": 0.6923076923076923,
+      "recall": 0.8181818181818182,
+      "f1_score": 0.75,
+      "roc_auc": 0.742965367965368
+    }
+  ],
+  "repeated_cv_metrics": [
+    {
+      "model": "Random Forest",
+      "accuracy_mean": 0.8423060109289616,
+      "accuracy_std": 0.0530158110571088,
+      "precision_mean": 0.8320825928939881,
+      "precision_std": 0.05507052270432398,
+      "recall_mean": 0.8928030303030303,
+      "recall_std": 0.05363762089777958,
+      "f1_score_mean": 0.8603952061622732,
+      "f1_score_std": 0.04605442330726113,
+      "roc_auc_mean": 0.9186882716049383,
+      "roc_auc_std": 0.035252098545793434
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy_mean": 0.8542622950819673,
+      "accuracy_std": 0.0482832575050478,
+      "precision_mean": 0.8492970358345121,
+      "precision_std": 0.05881407592104394,
+      "recall_mean": 0.8952272727272728,
+      "recall_std": 0.04874816047481796,
+      "f1_score_mean": 0.870172128530685,
+      "f1_score_std": 0.040929935733198676,
+      "roc_auc_mean": 0.9186438792688792,
+      "roc_auc_std": 0.03357816837299704
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "accuracy_mean": 0.8252131147540984,
+      "accuracy_std": 0.04510633684768444,
+      "precision_mean": 0.8231895913079612,
+      "precision_std": 0.04866922603977955,
+      "recall_mean": 0.8684469696969699,
+      "recall_std": 0.06048456097733332,
+      "f1_score_mean": 0.8435196327519527,
+      "f1_score_std": 0.039264904038789385,
+      "roc_auc_mean": 0.9059529822029821,
+      "roc_auc_std": 0.03341174640970077
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy_mean": 0.7832677595628417,
+      "accuracy_std": 0.048884372407623694,
+      "precision_mean": 0.787944509419175,
+      "precision_std": 0.057245074396121746,
+      "recall_mean": 0.8305681818181818,
+      "recall_std": 0.07074867327682965,
+      "f1_score_mean": 0.8059116828766372,
+      "f1_score_std": 0.04504060176082091,
+      "roc_auc_mean": 0.8286899751483083,
+      "roc_auc_std": 0.04305403179934511
+    }
+  ],
+  "nested_cv_metrics": [
+    {
+      "model": "Random Forest",
+      "accuracy_mean": 0.8407650273224043,
+      "accuracy_std": 0.056932810568486876,
+      "precision_mean": 0.8404479956204094,
+      "precision_std": 0.07937078275029417,
+      "recall_mean": 0.884659090909091,
+      "recall_std": 0.05182753991345002,
+      "f1_score_mean": 0.8592493821358171,
+      "f1_score_std": 0.045453958291405784,
+      "roc_auc_mean": 0.9147063391855059,
+      "roc_auc_std": 0.04476400094482902
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy_mean": 0.8540437158469946,
+      "accuracy_std": 0.05934245083731092,
+      "precision_mean": 0.8637173579109063,
+      "precision_std": 0.08596681386250118,
+      "recall_mean": 0.8844696969696969,
+      "recall_std": 0.044076327902390446,
+      "f1_score_mean": 0.8703991596638655,
+      "f1_score_std": 0.04426817058784343,
+      "roc_auc_mean": 0.9144996592913259,
+      "roc_auc_std": 0.04718533850813995
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "accuracy_mean": 0.7944808743169398,
+      "accuracy_std": 0.04091812619670808,
+      "precision_mean": 0.8055476673427991,
+      "precision_std": 0.07202326498313082,
+      "recall_mean": 0.8359848484848484,
+      "recall_std": 0.07012794944192573,
+      "f1_score_mean": 0.8157970641709701,
+      "f1_score_std": 0.03356020067343324,
+      "roc_auc_mean": 0.8797934704184703,
+      "roc_auc_std": 0.04435472238340181
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy_mean": 0.7977595628415302,
+      "accuracy_std": 0.046957158856070214,
+      "precision_mean": 0.7813022941970311,
+      "precision_std": 0.04836653494918773,
+      "recall_mean": 0.8782196969696969,
+      "recall_std": 0.07147858753267128,
+      "f1_score_mean": 0.824536105522021,
+      "f1_score_std": 0.04143143292216248,
+      "roc_auc_mean": 0.816941363035113,
+      "roc_auc_std": 0.062199957857920755
+    }
+  ],
+  "threshold_analysis": [
+    {
+      "threshold": 0.3,
+      "accuracy": 0.7377049180327869,
+      "precision": 0.6888888888888889,
+      "recall": 0.9393939393939394,
+      "f1_score": 0.7948717948717948,
+      "false_positives": 14,
+      "false_negatives": 2,
+      "true_positives": 31,
+      "true_negatives": 14
+    },
+    {
+      "threshold": 0.4,
+      "accuracy": 0.7868852459016393,
+      "precision": 0.75,
+      "recall": 0.9090909090909091,
+      "f1_score": 0.821917808219178,
+      "false_positives": 10,
+      "false_negatives": 3,
+      "true_positives": 30,
+      "true_negatives": 18
+    },
+    {
+      "threshold": 0.5,
+      "accuracy": 0.8524590163934426,
+      "precision": 0.8333333333333334,
+      "recall": 0.9090909090909091,
+      "f1_score": 0.8695652173913043,
+      "false_positives": 6,
+      "false_negatives": 3,
+      "true_positives": 30,
+      "true_negatives": 22
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.819672131147541,
+      "precision": 0.8666666666666667,
+      "recall": 0.7878787878787878,
+      "f1_score": 0.8253968253968254,
+      "false_positives": 4,
+      "false_negatives": 7,
+      "true_positives": 26,
+      "true_negatives": 24
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.7049180327868853,
+      "precision": 0.8260869565217391,
+      "recall": 0.5757575757575758,
+      "f1_score": 0.6785714285714286,
+      "false_positives": 4,
+      "false_negatives": 14,
+      "true_positives": 19,
+      "true_negatives": 24
+    }
+  ],
+  "multicollinearity_vif": [
+    {
+      "feature": "oldpeak",
+      "label": "ST depression induced by exercise",
+      "vif": 1.7064707982565248
+    },
+    {
+      "feature": "slope",
+      "label": "Slope of peak exercise ST segment",
+      "vif": 1.6374122596993377
+    },
+    {
+      "feature": "thalach",
+      "label": "Maximum heart rate achieved",
+      "vif": 1.6082947456433732
+    },
+    {
+      "feature": "age",
+      "label": "Age",
+      "vif": 1.451247916852096
+    },
+    {
+      "feature": "exang",
+      "label": "Exercise-induced angina",
+      "vif": 1.399794475077599
+    },
+    {
+      "feature": "cp",
+      "label": "Chest pain type",
+      "vif": 1.2865024705727692
+    },
+    {
+      "feature": "ca",
+      "label": "Major vessels colored by fluoroscopy",
+      "vif": 1.2374795734966622
+    },
+    {
+      "feature": "trestbps",
+      "label": "Resting blood pressure",
+      "vif": 1.175290387555902
+    },
+    {
+      "feature": "sex",
+      "label": "Sex",
+      "vif": 1.1601688995847437
+    },
+    {
+      "feature": "thal",
+      "label": "Thalassemia category",
+      "vif": 1.147702130212808
+    },
+    {
+      "feature": "chol",
+      "label": "Serum cholesterol",
+      "vif": 1.146067140791794
+    },
+    {
+      "feature": "fbs",
+      "label": "Fasting blood sugar > 120 mg/dl",
+      "vif": 1.0906485948272422
+    },
+    {
+      "feature": "restecg",
+      "label": "Resting ECG result",
+      "vif": 1.0600300806164198
+    }
+  ],
+  "feature_pair_correlations": [
+    {
+      "feature_1": "oldpeak",
+      "feature_2": "slope",
+      "correlation": -0.5763143815309939,
+      "absolute_correlation": 0.5763143815309939
+    },
+    {
+      "feature_1": "cp",
+      "feature_2": "exang",
+      "correlation": -0.3929373743580725,
+      "absolute_correlation": 0.3929373743580725
+    },
+    {
+      "feature_1": "thalach",
+      "feature_2": "slope",
+      "correlation": 0.38475438059767736,
+      "absolute_correlation": 0.38475438059767736
+    },
+    {
+      "feature_1": "exang",
+      "feature_2": "thalach",
+      "correlation": -0.3774114488412383,
+      "absolute_correlation": 0.3774114488412383
+    },
+    {
+      "feature_1": "oldpeak",
+      "feature_2": "thalach",
+      "correlation": -0.3422007459247005,
+      "absolute_correlation": 0.3422007459247005
+    },
+    {
+      "feature_1": "cp",
+      "feature_2": "thalach",
+      "correlation": 0.2933665820060729,
+      "absolute_correlation": 0.2933665820060729
+    },
+    {
+      "feature_1": "exang",
+      "feature_2": "oldpeak",
+      "correlation": 0.28676633649243344,
+      "absolute_correlation": 0.28676633649243344
+    },
+    {
+      "feature_1": "exang",
+      "feature_2": "slope",
+      "correlation": -0.2561062438300406,
+      "absolute_correlation": 0.2561062438300406
+    },
+    {
+      "feature_1": "ca",
+      "feature_2": "oldpeak",
+      "correlation": 0.23656044177478658,
+      "absolute_correlation": 0.23656044177478658
+    },
+    {
+      "feature_1": "ca",
+      "feature_2": "thalach",
+      "correlation": -0.2283110828854547,
+      "absolute_correlation": 0.2283110828854547
+    },
+    {
+      "feature_1": "thal",
+      "feature_2": "oldpeak",
+      "correlation": 0.2090904909004058,
+      "absolute_correlation": 0.2090904909004058
+    },
+    {
+      "feature_1": "thal",
+      "feature_2": "exang",
+      "correlation": 0.20582565983635143,
+      "absolute_correlation": 0.20582565983635143
+    },
+    {
+      "feature_1": "ca",
+      "feature_2": "cp",
+      "correlation": -0.19535634467105176,
+      "absolute_correlation": 0.19535634467105176
+    },
+    {
+      "feature_1": "thal",
+      "feature_2": "cp",
+      "correlation": -0.1603696343592772,
+      "absolute_correlation": 0.1603696343592772
+    },
+    {
+      "feature_1": "ca",
+      "feature_2": "thal",
+      "correlation": 0.1600854283264376,
+      "absolute_correlation": 0.1600854283264376
+    },
+    {
+      "feature_1": "cp",
+      "feature_2": "oldpeak",
+      "correlation": -0.1466922470721252,
+      "absolute_correlation": 0.1466922470721252
+    },
+    {
+      "feature_1": "ca",
+      "feature_2": "exang",
+      "correlation": 0.1253771017635063,
+      "absolute_correlation": 0.1253771017635063
+    },
+    {
+      "feature_1": "cp",
+      "feature_2": "slope",
+      "correlation": 0.11685419420886575,
+      "absolute_correlation": 0.11685419420886575
+    },
+    {
+      "feature_1": "thal",
+      "feature_2": "slope",
+      "correlation": -0.10331366531177844,
+      "absolute_correlation": 0.10331366531177844
+    },
+    {
+      "feature_1": "thal",
+      "feature_2": "thalach",
+      "correlation": -0.09490993600291675,
+      "absolute_correlation": 0.09490993600291675
+    },
+    {
+      "feature_1": "ca",
+      "feature_2": "slope",
+      "correlation": -0.09223636675937119,
+      "absolute_correlation": 0.09223636675937119
+    }
+  ],
+  "shap_feature_importance": [
+    {
+      "base_feature": "thal",
+      "mean_abs_shap": 0.545239791039228,
+      "label": "Thalassemia category"
+    },
+    {
+      "base_feature": "cp",
+      "mean_abs_shap": 0.5429807667278691,
+      "label": "Chest pain type"
+    },
+    {
+      "base_feature": "ca",
+      "mean_abs_shap": 0.4230868439037856,
+      "label": "Major vessels colored by fluoroscopy"
+    },
+    {
+      "base_feature": "oldpeak",
+      "mean_abs_shap": 0.30314246520783467,
+      "label": "ST depression induced by exercise"
+    },
+    {
+      "base_feature": "thalach",
+      "mean_abs_shap": 0.27957585740109264,
+      "label": "Maximum heart rate achieved"
+    },
+    {
+      "base_feature": "exang",
+      "mean_abs_shap": 0.2671658078460173,
+      "label": "Exercise-induced angina"
+    },
+    {
+      "base_feature": "chol",
+      "mean_abs_shap": 0.26594777315599855,
+      "label": "Serum cholesterol"
+    },
+    {
+      "base_feature": "sex",
+      "mean_abs_shap": 0.26394574206951005,
+      "label": "Sex"
+    },
+    {
+      "base_feature": "slope",
+      "mean_abs_shap": 0.22211850701144487,
+      "label": "Slope of peak exercise ST segment"
+    },
+    {
+      "base_feature": "restecg",
+      "mean_abs_shap": 0.1492958348240239,
+      "label": "Resting ECG result"
+    },
+    {
+      "base_feature": "trestbps",
+      "mean_abs_shap": 0.10744038548813156,
+      "label": "Resting blood pressure"
+    },
+    {
+      "base_feature": "age",
+      "mean_abs_shap": 0.00630039546668791,
+      "label": "Age"
+    },
+    {
+      "base_feature": "fbs",
+      "mean_abs_shap": 0.004541228908173296,
+      "label": "Fasting blood sugar > 120 mg/dl"
+    }
+  ],
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        22,
+        6
+      ],
+      [
+        3,
+        30
+      ]
+    ],
+    "Random Forest": [
+      [
+        18,
+        10
+      ],
+      [
+        4,
+        29
+      ]
+    ],
+    "Neural Network (MLP)": [
+      [
+        21,
+        7
+      ],
+      [
+        7,
+        26
+      ]
+    ],
+    "Decision Tree": [
+      [
+        16,
+        12
+      ],
+      [
+        6,
+        27
+      ]
+    ]
+  },
+  "best_params": {
+    "Logistic Regression": {
+      "best_cv_roc_auc": 0.9111370111370112,
+      "best_params": {
+        "model__C": 0.1,
+        "model__class_weight": null
+      }
+    },
+    "Decision Tree": {
+      "best_cv_roc_auc": 0.8527583527583527,
+      "best_params": {
+        "model__criterion": "gini",
+        "model__max_depth": 3,
+        "model__min_samples_leaf": 1
+      }
+    },
+    "Random Forest": {
+      "best_cv_roc_auc": 0.9092851592851593,
+      "best_params": {
+        "model__max_depth": 4,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 100
+      }
+    },
+    "Neural Network (MLP)": {
+      "best_cv_roc_auc": 0.8896917896917896,
+      "best_params": {
+        "model__activation": "tanh",
+        "model__alpha": 0.01,
+        "model__hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "model__learning_rate_init": 0.003
+      }
+    }
+  },
+  "top_features": [
+    {
+      "feature": "ca",
+      "label": "Major vessels colored by fluoroscopy",
+      "importance_mean": 0.06791125541125538,
+      "importance_std": 0.014160026091049266
+    },
+    {
+      "feature": "sex",
+      "label": "Sex",
+      "importance_mean": 0.031114718614718585,
+      "importance_std": 0.014213690109388886
+    },
+    {
+      "feature": "thalach",
+      "label": "Maximum heart rate achieved",
+      "importance_mean": 0.03019480519480518,
+      "importance_std": 0.016929188442972712
+    },
+    {
+      "feature": "thal",
+      "label": "Thalassemia category",
+      "importance_mean": 0.02862554112554109,
+      "importance_std": 0.025559175788530415
+    },
+    {
+      "feature": "cp",
+      "label": "Chest pain type",
+      "importance_mean": 0.027976190476190422,
+      "importance_std": 0.019921285266745085
+    },
+    {
+      "feature": "oldpeak",
+      "label": "ST depression induced by exercise",
+      "importance_mean": 0.020833333333333297,
+      "importance_std": 0.011025557391802417
+    },
+    {
+      "feature": "slope",
+      "label": "Slope of peak exercise ST segment",
+      "importance_mean": 0.012445887445887437,
+      "importance_std": 0.007391862041787527
+    },
+    {
+      "feature": "exang",
+      "label": "Exercise-induced angina",
+      "importance_mean": 0.009902597402597363,
+      "importance_std": 0.010985115045920245
+    },
+    {
+      "feature": "restecg",
+      "label": "Resting ECG result",
+      "importance_mean": 0.002272727272727243,
+      "importance_std": 0.005222912775763495
+    },
+    {
+      "feature": "fbs",
+      "label": "Fasting blood sugar > 120 mg/dl",
+      "importance_mean": 0.00021645021645022577,
+      "importance_std": 0.0004329004329004516
+    }
+  ]
+}
